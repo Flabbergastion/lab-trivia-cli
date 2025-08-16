@@ -16,7 +16,11 @@ const questions = [
     { question: 'A camera inspired the original logo of what social media platform?', options: ['Facebook', 'Instagram', 'Snapchat', 'WhatsApp'], answer: 'Instagram'},
     { question: 'The term “Grand Prix” was first used in a motor race in which country?', options: ['France', 'Spain', 'Italy', 'Belgium'], answer: 'France'},
     { question: 'Which member of the Scooby Doo gang typically wears a purple dress?', options: ['Velma', 'Daphne', 'Shaggy', 'ScoobyDoo'], answer: 'Daphne'},
-    { question: 'What type of fish is Nemo?', options: ['Clownfish', 'Rainbow Trout', 'Orangefish', 'Spotted Lionfish'], answer: 'Clownfish'},    
+    { question: 'What type of fish is Nemo?', options: ['Clownfish', 'Rainbow Trout', 'Orangefish', 'Spotted Lionfish'], answer: 'Clownfish'},
+    { question: 'How many legs does a spider have?', options: ['Eight', 'Ten', 'Six', 'Twelve'], answer: 'Eight'},
+    { question: 'Which city was the first modern Olympic Games held?', options: ['Rome', 'Sparta', 'Florence', 'Athens'], answer: 'Athens'},
+    { question: 'What is the tennis term for a serve that the opponent cannot touch?', options: ['Slam', 'Ace', 'Advantage', 'Deuce'], answer: 'Ace'},
+    { question: 'What is the largest carnivore native to the UK?', options: ['Polar Bear', 'The Badger', 'Elephant Seal', 'Gigantosaurus'], answer: 'The Badger'},        
     
     
 
